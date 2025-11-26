@@ -114,7 +114,6 @@ complexityBox.forEach(elements => {
 
         elements.classList.add("border");
 
-
     });
 
 });
