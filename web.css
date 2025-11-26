@@ -193,7 +193,7 @@ main {
     margin-top: 20px;
     height: 35px;
     width: 120px;
-    background-image: url("../asset/quizup-login-form.png");
+    background-image: url("quizup-login-form.png");
     background-repeat: no-repeat;
     background-size: cover;
 
@@ -389,7 +389,7 @@ input::placeholder{
 
     overflow: hidden;
     padding-right: 20px;
-    background: url("../asset/pausebutton.png");
+    background-image: url("pausebutton.png");
     background-repeat: no-repeat;
     background-size: contain;
     background-position: center;
@@ -459,7 +459,7 @@ input::placeholder{
     height: 290px;
     width: 100%;
     margin-top: 40px;
-    background: url("../asset/bird_.png");
+    background-image: url("bird_.png");
     background-repeat: no-repeat;
     background-size: contain;
     background-position: center;
@@ -489,7 +489,7 @@ input::placeholder{
 .roundVectorClass {
 
     width: 100%;
-    background: url("../asset/Vector-2.png");
+    background-image: url("Vector-2.png");
     background-repeat: no-repeat;
     background-size: contain;
     background-position: center;
