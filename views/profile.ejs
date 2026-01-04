@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profile</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="/stylesheets/web.css">
+</head>
+
+<body class="bg-gray-50 min-h-screen w-full flex flex-col items-center justify-center">
+    <header class="h-full w-full">
+        <div class="navigation jua-regular flex ">
+            <div class="menuIconClass">
+                <img src="../images/menuIcon.png" id="menuIconId" />
+            </div>
+            <div class="logoClass jua-regular">
+                <a href="/"><img src="../images/Quiz Up.png"
+                        id="logoId" /></a>
+            </div>
+            <% if(!userWantedObject) {%>
+
+                <div class="signUpClass">
+                    <a href="/signup"><img src="../images/profileIcon.png" id="signUpId" /></a>
+                </div>
+                <%} else{%>
+                    <div class="signUpClassAfterLoginSignUp">
+                        <a href="/profile"><img src="<%=userWantedObject.profilePicture%>" id="signUpId" /></a>
+                    </div>
+                    <% } %>
+
+        </div>
+    </header>
+    <main class="flex justify-center items-center h-full w-full p-5">
+        <div class="bg-white rounded-2xl shadow-xl max-w-4xl w-full overflow-hidden">
+
+            <div class="px-8 pb-8">
+                <div class="flex flex-col md:flex-row gap-8 -mt-16">
+                    <!-- Profile Image Section -->
+                    <div class="flex flex-col items-center md:items-start">
+                        <div class="relative">
+                            <img src="<%=userWantedObject.profilePicture%>"
+                                alt="Profile"
+                                class="w-32 h-32 rounded-full border-4 border-white shadow-lg object-cover">
+                            <div
+                                class="absolute bottom-2 right-2 w-4 h-4 bg-green-500 rounded-full border-2 border-white">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- User Details Section -->
+                    <div class="flex-1 mt-4 md:mt-16">
+                        <div class="space-y-6">
+                            <div>
+                                <h1 class="text-3xl font-bold text-gray-900"><%=userWantedObject.username%></h1>
+                                <p class="text-gray-500 mt-1">Software Engineer</p>
+                            </div>
+
+                            <div class="space-y-4">
+                                <!-- Username -->
+                                <div class="flex items-start">
+                                    <div class="w-32 text-sm font-medium text-gray-500">Username</div>
+                                    <div class="flex-1">
+                                        <p class="text-gray-900 font-medium"><%=userWantedObject.username%></p>
+                                    </div>
+                                </div>
+
+                                <!-- Email -->
+                                <div class="flex items-start">
+                                    <div class="w-32 text-sm font-medium text-gray-500">Email</div>
+                                    <div class="flex-1">
+                                        <p class="text-gray-900 font-medium"><%=userWantedObject.email%></p>
+                                    </div>
+                                </div>
+
+                                <!-- Member Since -->
+                                <div class="flex items-start">
+                                    <div class="w-32 text-sm font-medium text-gray-500">Member Since</div>
+                                    <div class="flex-1">
+                                        <p class="text-gray-900 font-medium">January 2023</p>
+                                    </div>
+                                </div>
+
+                                <!-- Location -->
+                                <div class="flex items-start">
+                                    <div class="w-32 text-sm font-medium text-gray-500">Location</div>
+                                    <div class="flex-1">
+                                        <p class="text-gray-900 font-medium">San Francisco, CA</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Action Buttons -->
+                            <div class="flex flex-wrap gap-3 pt-4">
+                                <button
+                                    class="px-6 py-2.5 bg-blue-600 text-white rounded-lg font-medium hover:bg-blue-700 transition-colors shadow-sm">
+                                    Edit Profile
+                                </button>
+                                <button onclick="handleLogout()"
+                                    class="px-6 py-2.5 bg-gray-100 text-gray-700 rounded-lg font-medium hover:bg-gray-200 transition-colors">
+                                    Logout
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Additional Stats Section -->
+                <div class="grid grid-cols-3 gap-4 mt-8 pt-8 border-t border-gray-200">
+                    <div class="text-center">
+                        <p class="text-2xl font-bold text-gray-900">127</p>
+                        <p class="text-sm text-gray-500 mt-1">Projects</p>
+                    </div>
+                    <div class="text-center">
+                        <p class="text-2xl font-bold text-gray-900">2.4K</p>
+                        <p class="text-sm text-gray-500 mt-1">Followers</p>
+                    </div>
+                    <div class="text-center">
+                        <p class="text-2xl font-bold text-gray-900">845</p>
+                        <p class="text-sm text-gray-500 mt-1">Following</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="h-full w-full">
+        <div class="footer jua-regular">
+            ©2024 QuizUp - Made By Sadaan Khan
+        </div>
+    </footer>
+</body>
+
+</html>

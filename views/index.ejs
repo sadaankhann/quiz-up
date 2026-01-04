@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="../stylesheets/web.css" />
+</head>
+
+<body>
+    <header>
+        <div class="navigation jua-regular">
+            <div class="menuIconClass">
+                <img src="../images/menuIcon.png" id="menuIconId" />
+            </div>
+            <div class="logoClass jua-regular">
+                <a href="/"><img src="../images/Quiz Up.png"
+                        id="logoId" /></a>
+            </div>
+            <% if(!userWantedObject) {%>
+
+                <div class="signUpClass">
+                    <a href="/signup"><img src="../images/profileIcon.png" id="signUpId" /></a>
+                </div>
+                <%} else{%>
+                    <div class="signUpClassAfterLoginSignUp">
+                        <a href="/profile"><img src="<%=userWantedObject.profilePicture%>" id="signUpId" /></a>
+                    </div>
+                    <% } %>
+
+        </div>
+    </header>
+    <main>
+
+        <audio id="singleMouseClick">
+            <source src="../public/audioFiles/mouse-click-104737-[AudioTrimmer.com] (1)-[AudioTrimmer.com] (1).mp3" />
+        </audio>
+        <div class="menu slidingMenu jua-regular hidden">
+            <div class="home menuItems">
+                Home
+            </div>
+            <div class="breaker"></div>
+            <div class="about menuItems">
+                About
+            </div>
+            <div class="breaker"></div>
+            <div class="contact menuItems">
+                Contact
+            </div>
+            <div class="breaker"></div>
+            <div class="privacy menuItems">
+                Privacy
+            </div>
+        </div>
+
+        <div class="mainContainer baloo-bhai-2-bold">
+            <div class="container">
+
+                <div class="heroSection">
+                    <div class="heroSectionOne">
+                        <div class="containerOne">
+                            <div class="heroSectionHeading jua-regular">
+                                <h2>Fun & Interactive Quizzes</h2>
+                            </div>
+                            <div class="heroSectionParagraph">
+                                <p>Learning becomes exciting with colorful, gamified quizzes designed especially for
+                                    young
+                                    minds.</p>
+                            </div>
+                            <div class="pauseSection">
+                                <div class="pauseButtonClass transition">
+                                </div>
+                                <div class="pauseText">
+                                    <h2>Play Quiz</h2>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="containerTwo">
+                            <div class="birdImageClass">
+
+
+                            </div>
+                            <div class="roundVectorClass">
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="heroSectionTwo hidden">
+                        <div class="backButtonClass">
+                            <img src="../images/backButton.png" id="backButtonId" />
+                        </div>
+                        <div class="headingClass">
+                            <h2 id="headingId">What Type of Quiz Do You Want to Play?</h2>
+                        </div>
+                        <div class="mainOutsideClass">
+                            <div class="outsideFlexClass">
+                                <div class="grid1">
+                                    <div class="textHeading1Class">
+                                        <h2 id="textHeading1Id">Fun Quizzes</h2>
+                                    </div>
+                                    <div class="box1 riddleClass thirdPage">
+                                        <img src="../images/riddle.png" id="riddleId" />
+                                        <p id="riddleText">Riddle</p>
+                                    </div>
+                                    <div class="box2 riddleClass thirdPage grid1Row2">
+                                        <img src="../images/iq.png" id="riddleId1" />
+                                        <p id="riddleText1">IQ</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!--  -->
+                            <div class="outsideFlexClass1">
+                                <div class="arrowPNGClass">
+                                    <img src="../images/arrowPNG.png" id="arrowPNGId" />
+                                </div>
+                            </div>
+
+                            <!--  -->
+
+                            <div class="outsideFlexClass2">
+
+                                <div class="grid2HeadingClass">
+                                    <h2 id="grid2HeadingId">Informational Quizzes</h2>
+                                </div>
+
+                                <div class="grid2">
+
+
+                                    <div class="grid2Boxes thirdPage">
+                                        <img src="../images/math.png" id="grid2Images" />
+                                        <p id="grid2ImageText">Math</p>
+                                    </div>
+                                    <div class="grid2Boxes thirdPage">
+                                        <img src="../images/science.png" id="grid2Images" />
+                                        <p id="grid2ImageText">Science</p>
+                                    </div>
+
+                                    <div class="grid2Boxes thirdPage grid2Column2">
+                                        <img src="../images/geography.png" id="grid2Images1" />
+                                        <p id="grid2ImageText1">Geography</p>
+                                    </div>
+                                    <div class="grid2Boxes thirdPage grid2Column2">
+                                        <img src="../images/history.png" id="grid2Images" />
+                                        <p id="grid2ImageText">History</p>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="heroSectionThree hidden">
+                        <div class="backButton2Class">
+                            <img src="../images/backButton.png" id="backButton2Id" />
+                        </div>
+                        <div class="textHeadingSectionThree1Class">
+                            <h2 id="textHeadingSectionThree1Id">How Difficult Do You Wanna Go?</h2>
+                        </div>
+                        <div class="heroSectionThreeFlex1">
+                            <div class="complexity">
+
+                                <div class="easy complexityBox1">
+                                    <img src="../images/easy.png" id="complexityBox1Image1" />
+                                    <h2 id="complexityBox1Text1">Easy</h2>
+                                </div>
+
+                                <div class="easy complexityBox2">
+                                    <img src="../images/medium.png" id="complexityBox1Image2" />
+                                    <h2 id="complexityBox1Text2">Medium</h2>
+                                </div>
+
+                                <div class="easy complexityBox3">
+                                    <img src="../images/hard.png" id="complexityBox1Image3" />
+                                    <h2 id="complexityBox1Text3">Hard</h2>
+                                </div>
+
+                            </div>
+                        </div>
+                        <div class="textHeadingSectionThree1Class">
+                            <h2 id="textHeadingSectionThree1Id">How Many Questions Will You Answer?</h2>
+                        </div>
+                        <div class="numberOfQuestionsClass">
+                            <p id="questionText" style="font-size: 30px;">5</p>
+                            <input type="range" id="questionsBar" min="5" max="30" step="5" value="5">
+                        </div>
+                        <div class="goButtonClass">
+                            <button id="goButtonId">Start</button>
+                        </div>
+                    </div>
+
+                    <!-- HERO SECTION 4 -->
+
+                    <div class="gameSection hidden">
+                        <div class="timeClass">
+                            <div class="greenTimeColor hidden">
+                            </div>
+                        </div>
+                        <div class="questionNumberAndQuestion">
+                            <div class="questionCount">
+                                <h2 id="questionCountId">Q1.</h2>
+                            </div>
+                            <div class="question">
+                                <div class="questionContainerClass1">
+                                    <h2 id="hhh">How Types of Color Are There?</h2>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="gridForOptions">
+                            <div class="option1 options">
+                                <div class="innerCheckBox">
+                                </div>
+                                <div class="textContent_a_Easy flex textContent">
+                                    Kiya Bol Raha Hain
+                                </div>
+                            </div>
+                            <div class="option2 options">
+                                <div class="innerCheckBox">
+
+                                </div>
+                                <div class="textContent_b_Easy textContent">
+                                    Kiya Bol Raha Hain
+                                </div>
+                            </div>
+                            <div class="option3 options">
+                                <div class="innerCheckBox">
+
+                                </div>
+                                <div class="textContent_c_Easy textContent">
+                                    Kiya Bol Raha Hain
+                                </div>
+                            </div>
+                            <div class="option4 options">
+                                <div class="innerCheckBox">
+                                </div>
+                                <div class="textContent_d_Easy textContent">
+                                    Kiya Bol Raha Hain
+                                </div>
+                            </div>
+                        </div>
+                        <div class="buttons2 noto-serif-bold">
+                            <div class="hintClass">
+                                <button id="hintId"><img src="../images/hint.png" height="28" id="hintImage" />
+                                    <p id="hintPara">Hint</p>
+                                </button>
+                            </div>
+                            <div class="nextClass">
+                                <button id="nextId"><img src="../images/right-arrow.png" id="nextImage" height="28" />
+                                    <p id="nextPara">Next</p>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="heroSectionFive hidden">
+                        <div class="quizResultClass">
+                            <h2 id="quizResultId">Quiz Result</h2>
+                        </div>
+                        <div class="totalNoOfQuestions">
+                            <div class="arrowImageClass">
+                                <img src="../images/lastSectionArrow.png" height="40" />
+                            </div>
+                            <div class="bracker">
+                                <div class="textString">
+                                    Total Number of Questions:
+                                </div>
+                                <div class="textNumber">
+                                    15
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="totalNoOfQuestions">
+                            <div class="arrowImageClass">
+                                <img src="../images/lastSectionArrow.png" height="40" />
+                            </div>
+                            <div class="bracker">
+                                <div class="textString">
+                                    Questions You Have Answered Right:
+                                </div>
+                                <div class="textNumber1">
+                                    11
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="totalNoOfQuestions">
+                            <div class="arrowImageClass">
+                                <img src="../images/lastSectionArrow.png" height="40" id="arrowImageId" />
+                            </div>
+                            <div class="bracker">
+                                <div class="textString">
+                                    Questions You Have Answered Wrong:
+                                </div>
+                                <div class="textNumber2">
+                                    11
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="totalNoOfQuestions">
+                            <div class="arrowImageClass">
+                                <img src="../images/lastSectionArrow.png" height="40" />
+                            </div>
+                            <div class="bracker">
+                                <div class="textString">
+                                    Time You Have Taken:
+                                </div>
+                                <div class="textNumber3">
+                                    02:05
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="lastSection">
+                            <div class="socials">
+                                <div class="whatsappClass">
+                                    <img src="../images/whatsappIcon.png" height="40" id="whatsappId" />
+                                </div>
+                                <div class="facebookClass">
+                                    <a href="https://www.facebook.com/sharer/sharer.php?u=YOUR_LINK_HERE"
+                                        target="_blank">
+                                        <img src="../images/facebookIcon.png" height="30" id="facebookId" />
+                                    </a>
+                                </div>
+                                <div class="saveButtonClass">
+                                    <img src="../images/screenshotImage.png" height="30" id="saveButtonId" />
+                                </div>
+                            </div>
+                            <div class="barClass">
+                                <img src="../images/bar.png" height="50" id="barId" />
+                            </div>
+                            <div class="playAgainClass">
+                                <button id="playAgainId"><img src="../images/playAgainButton.png" height="30px"
+                                        style="padding-right: 8px;" /> Play Again!</button>
+                            </div>
+                        </div>
+                    </div>
+
+
+                </div>
+
+
+
+            </div>
+        </div>
+        <div class="flex">
+            <div class="alert hidden noto-serif-bold">
+                <div class="redCrossIconAndrulesHeading">
+                    <div class="rulesHeadingClass">
+                        <h2>Important Points To Keep In Mind</h2>
+                    </div>
+                    <div class="redCrossIconClass">
+                        <img src="../images/redCrossIcon.png" id="redCrossIconId" />
+                    </div>
+                </div>
+                <div class="rulesParagraphClass">
+                    <p>1. Each Question Will Be Of 15 seconds, After that the
+                        next question will automatically be asked, whether you
+                        have answered the previous one or not.
+                    <p>
+
+
+                    <p class="para">2 . You will not be able to know if you have answered a
+                        particular question right or wrong, Until you answer all
+                        the questions.
+                    </p>
+
+                    <p class="para">3 . After answering all your questions you will then see a page containing all
+                        the
+                        information of your quiz(such as How many you answered right, No of skipped
+                        questions, Questions you have answered wrong (etc)).
+                    </p>
+                </div>
+                <div class="letsPlayClass">
+                    <button id="letsPlayId" class="baloo-bhai-2-bold">Let's Play!</button>
+                </div>
+            </div>
+        </div>
+        </div>
+        </div>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+    <script src="../javascripts/nav.js"></script>
+    <script src="../javascripts/web.js" defer></script>
+    <footer>
+        <div class="footer jua-regular">
+            ©2024 QuizUp - Made By Sadaan Khan
+        </div>
+    </footer>
+</body>
+
+</html>
