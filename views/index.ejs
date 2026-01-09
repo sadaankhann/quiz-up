@@ -15,8 +15,7 @@
                 <img src="../images/menuIcon.png" id="menuIconId" />
             </div>
             <div class="logoClass jua-regular">
-                <a href="/"><img src="../images/Quiz Up.png"
-                        id="logoId" /></a>
+                <a href="/"><img src="../images/Quiz Up.png" id="logoId" /></a>
             </div>
             <% if(!userWantedObject) {%>
 
@@ -37,21 +36,23 @@
             <source src="../public/audioFiles/mouse-click-104737-[AudioTrimmer.com] (1)-[AudioTrimmer.com] (1).mp3" />
         </audio>
         <div class="menu slidingMenu jua-regular hidden">
-            <div class="home menuItems">
-                Home
-            </div>
+            <a href="/">
+                <div class="home menuItems">
+                    Home
+                </div>
+            </a>
             <div class="breaker"></div>
-            <div class="about menuItems">
-                About
-            </div>
+            <a href="/about">
+                <div class="about menuItems">
+                    About
+                </div>
+            </a>
             <div class="breaker"></div>
-            <div class="contact menuItems">
-                Contact
-            </div>
-            <div class="breaker"></div>
-            <div class="privacy menuItems">
-                Privacy
-            </div>
+            <a href="/contact">
+                <div class="contact menuItems">
+                    Contact
+                </div>
+            </a>
         </div>
 
         <div class="mainContainer baloo-bhai-2-bold">
@@ -241,11 +242,6 @@
                             </div>
                         </div>
                         <div class="buttons2 noto-serif-bold">
-                            <div class="hintClass">
-                                <button id="hintId"><img src="../images/hint.png" height="28" id="hintImage" />
-                                    <p id="hintPara">Hint</p>
-                                </button>
-                            </div>
                             <div class="nextClass">
                                 <button id="nextId"><img src="../images/right-arrow.png" id="nextImage" height="28" />
                                     <p id="nextPara">Next</p>

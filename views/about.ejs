@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Quiz App</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../stylesheets/web.css">
+</head>
+
+<body class="bg-gradient-to-br from-indigo-50 via-white to-purple-50 min-h-screen">
+    <header>
+        <div class="navigation jua-regular">
+            <div class="menuIconClass">
+                <img src="../images/menuIcon.png" id="menuIconId" />
+            </div>
+            <div class="logoClass jua-regular">
+                <a href="/"><img src="../images/Quiz Up.png" id="logoId" /></a>
+            </div>
+            <% if(!userWantedObject) {%>
+
+                <div class="signUpClass">
+                    <a href="/signup"><img src="../images/profileIcon.png" id="signUpId" /></a>
+                </div>
+                <%} else{%>
+                    <div class="signUpClassAfterLoginSignUp">
+                        <a href="/profile"><img src="<%=userWantedObject.profilePicture%>" id="signUpId" /></a>
+                    </div>
+                    <% } %>
+
+        </div>
+    </header>
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <div class="text-center">
+            <h1 class="text-5xl font-bold text-gray-900 mb-6">About Us</h1>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto">We're on a mission to make learning fun, engaging, and
+                accessible for everyone through interactive quizzes.</p>
+        </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="bg-white rounded-2xl shadow-xl p-8 md:p-12">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl font-bold text-gray-900 mb-4">Our Mission</h2>
+                    <p class="text-gray-600 mb-4">At QuizApp, we believe that learning should be an adventure, not a
+                        chore. We've created a platform that transforms education into an engaging experience through
+                        carefully crafted quizzes that challenge, inspire, and educate.</p>
+                    <p class="text-gray-600">Whether you're a student preparing for exams, a professional expanding your
+                        knowledge, or simply someone who loves trivia, our platform offers something for everyone.</p>
+                </div>
+                <div class="bg-gradient-to-r from-green-500 to-emerald-600
+ rounded-xl p-8 text-white">
+                    <div class="space-y-6">
+                        <div>
+                            <div class="text-4xl font-bold">10K+</div>
+                            <div class="text-indigo-100">Active Users</div>
+                        </div>
+                        <div>
+                            <div class="text-4xl font-bold">500+</div>
+                            <div class="text-indigo-100">Quizzes Available</div>
+                        </div>
+                        <div>
+                            <div class="text-4xl font-bold">50K+</div>
+                            <div class="text-indigo-100">Questions Answered</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <h2 class="text-3xl font-bold text-center text-gray-900 mb-12">Our Core Values</h2>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-white rounded-xl shadow-lg p-8 hover:shadow-xl transition">
+                <div class="w-12 h-12 bg-indigo-100 rounded-lg flex items-center justify-center mb-4">
+                    <svg class="w-6 h-6 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z">
+                        </path>
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold text-gray-900 mb-2">Innovation</h3>
+                <p class="text-gray-600">We constantly evolve our platform with cutting-edge features to enhance the
+                    learning experience.</p>
+            </div>
+            <div class="bg-white rounded-xl shadow-lg p-8 hover:shadow-xl transition">
+                <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-4">
+                    <svg class="w-6 h-6 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253">
+                        </path>
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold text-gray-900 mb-2">Quality</h3>
+                <p class="text-gray-600">Every quiz is carefully designed and reviewed to ensure accuracy and
+                    educational value.</p>
+            </div>
+            <div class="bg-white rounded-xl shadow-lg p-8 hover:shadow-xl transition">
+                <div class="w-12 h-12 bg-pink-100 rounded-lg flex items-center justify-center mb-4">
+                    <svg class="w-6 h-6 text-pink-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z">
+                        </path>
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold text-gray-900 mb-2">Community</h3>
+                <p class="text-gray-600">We foster a supportive community where learners can grow together and share
+                    knowledge.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <div class="bg-gradient-to-r from-green-500 to-emerald-600 rounded-2xl shadow-2xl p-8 md:p-12 text-white">
+            <h2 class="text-3xl font-bold mb-6">Our Story</h2>
+            <p class="text-lg text-green-100 mb-4">QuizApp was born from a simple idea: what if learning could feel less
+                like work and more like play? Our founders, a group of educators and developers, noticed that
+                traditional study methods weren't resonating with modern learners.</p>
+            <p class="text-lg text-green-100">In 2023, we launched QuizApp with a handful of quizzes and a vision to
+                revolutionize online learning. Today, we're proud to serve thousands of users worldwide, helping them
+                achieve their learning goals one question at a time.</p>
+        </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <div class="bg-white rounded-2xl shadow-xl p-8 md:p-12 text-center">
+            <h2 class="text-3xl font-bold text-gray-900 mb-4">Ready to Start Your Learning Journey?</h2>
+            <p class="text-xl text-gray-600 mb-8">Join thousands of learners who are already improving their knowledge
+                with QuizApp.</p>
+            <a href="/">
+                <button
+                    class="bg-gradient-to-r from-green-500 to-emerald-600 text-white px-8 py-4 rounded-lg text-lg font-semibold hover:from-indigo-700 hover:to-purple-700 transition shadow-lg hover:shadow-xl">
+                    Get Started Today
+                </button>
+            </a>
+        </div>
+    </section>
+    <footer class="w-full h-full">
+        <div class="footer jua-regular">
+            ©2024 QuizUp - Made By Sadaan Khan
+        </div>
+    </footer>
+
+
+</body>
+
+</html>

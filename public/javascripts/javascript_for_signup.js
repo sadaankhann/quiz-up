@@ -27,7 +27,7 @@ function userStatus(status, statusForAttributes) {
     afterThisDiv.appendChild(userExistDiv);
 
     setTimeout(()=>{
-        userExistDiv.classList.add('hidden');
+        userExistDiv.remove();
     }, 2000)
 
 }
@@ -45,6 +45,7 @@ async function submitForm(e) {
             profilePicture: form.profilepicture.value,
             email: form.email.value,
             password: form.password.value,
+            confirmpassword: form.confirmpassword.value
         })
     });
 
