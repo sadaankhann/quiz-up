@@ -9,7 +9,7 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 app.use(express.static(path.join(__dirname, '../public')));
 
-app.set('view engine', 'ejs');
+app.set('view engine', path.join(__dirname, "../views"));
 const bcrypt = require('bcrypt');
 
 const Model = require('../userModel');
@@ -158,6 +158,4 @@ app.get('/delete', async function (req, res) {
     res.send("Done");
 })
 
-app.listen(3000, () => {
-    console.log('Server is started!');
-})
+module.exports = app;
